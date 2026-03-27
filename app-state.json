@@ -1,0 +1,264 @@
+{
+  "users": [
+    {
+      "id": "user-mn9f7ajf-3nmlgn",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "test123",
+      "role": "citizen",
+      "constituency": "New Delhi",
+      "createdAt": "2026-03-27T21:35:33.915Z"
+    },
+    {
+      "id": "usr-mn94a4d1-qtu071",
+      "name": "Rishan Jain",
+      "email": "rishannjain@gmail.com",
+      "password": "123456",
+      "role": "citizen",
+      "city": "delhi",
+      "constituency": "north delhi",
+      "createdAt": "2026-03-27T16:29:50.101Z"
+    },
+    {
+      "id": "user-mn9fs282-f3phrg",
+      "name": "naman",
+      "email": "rishan221006@gmail.com",
+      "password": "123456",
+      "role": "politician",
+      "constituency": "Model Town",
+      "createdAt": "2026-03-27T21:51:42.914Z"
+    },
+    {
+      "id": "user-mn9h4jbp-6p6jak",
+      "name": "Rishan Jain",
+      "email": "rishannjain@gmail.com",
+      "password": "123456",
+      "role": "citizen",
+      "constituency": "New Delhi",
+      "createdAt": "2026-03-27T22:29:24.565Z"
+    }
+  ],
+  "issues": [
+    {
+      "id": "issue-seed-1",
+      "ticket": "NS-2401",
+      "title": "Overflowing bins near INA Market Gate 2",
+      "category": "Sanitation",
+      "priority": "high",
+      "ward": "New Delhi",
+      "location": "INA Market",
+      "constituency": "New Delhi",
+      "contact": "",
+      "description": "Garbage pickup missed the market lane and waste is spilling onto the footpath.",
+      "department": "Sanitation & Solid Waste Department",
+      "assignedDesk": "Zone Sanitation Operations",
+      "status": "in_progress",
+      "createdAt": "2026-03-25T22:28:02.374Z",
+      "updatedAt": "2026-03-26T22:28:02.374Z",
+      "createdBy": {
+        "id": "seed-citizen-1",
+        "name": "Aarav Mehta",
+        "email": "seed-citizen@nagariksetu.local"
+      },
+      "timeline": [
+        {
+          "at": "2026-03-25T22:28:02.374Z",
+          "actor": "Aarav Mehta",
+          "note": "Complaint filed by citizen."
+        },
+        {
+          "at": "2026-03-25T22:28:02.374Z",
+          "actor": "System",
+          "note": "Auto-assigned to Sanitation & Solid Waste Department (Zone Sanitation Operations)."
+        },
+        {
+          "at": "2026-03-26T22:28:02.374Z",
+          "actor": "MLA Priya Sharma",
+          "note": "Cleanup team dispatched for the evening cycle."
+        }
+      ]
+    },
+    {
+      "id": "issue-seed-2",
+      "ticket": "NS-2402",
+      "title": "Potholes at the Lajpat Nagar ring road turn",
+      "category": "Roads",
+      "priority": "medium",
+      "ward": "Kalkaji",
+      "location": "Lajpat Nagar",
+      "constituency": "Kalkaji",
+      "contact": "",
+      "description": "Multiple potholes are opening up near the service lane and slowing school traffic.",
+      "department": "Public Works Department",
+      "assignedDesk": "Road and Footpath Maintenance",
+      "status": "in_progress",
+      "createdAt": "2026-03-26T21:33:41.677Z",
+      "updatedAt": "2026-03-27T21:52:14.710Z",
+      "createdBy": {
+        "id": "seed-citizen-1",
+        "name": "Aarav Mehta",
+        "email": "seed-citizen@nagariksetu.local"
+      },
+      "timeline": [
+        {
+          "at": "2026-03-26T21:33:41.677Z",
+          "actor": "Aarav Mehta",
+          "note": "Complaint filed by citizen."
+        },
+        {
+          "at": "2026-03-26T21:33:41.677Z",
+          "actor": "System",
+          "note": "Auto-assigned to Public Works Department (Road and Footpath Maintenance)."
+        },
+        {
+          "at": "2026-03-27T21:52:14.710Z",
+          "actor": "naman",
+          "note": "Status changed to in progress."
+        }
+      ]
+    }
+  ],
+  "petitions": [],
+  "polls": [
+    {
+      "id": "poll-seed-1",
+      "question": "Which local upgrade should be prioritised this month?",
+      "endDate": "2026-04-03",
+      "createdAt": "2026-03-26T21:33:41.677Z",
+      "updatedAt": "2026-03-26T22:28:02.374000+00:00",
+      "createdById": "seed-citizen-1",
+      "createdByName": "Aarav Mehta",
+      "audience": "citizens",
+      "options": [
+        {
+          "id": "opt-seed-1",
+          "text": "Drain cleaning near markets",
+          "votes": [
+            "seed-citizen-1",
+            "usr-citizen-demo",
+            "usr-mn94a4d1-qtu071"
+          ]
+        },
+        {
+          "id": "opt-seed-2",
+          "text": "Streetlight replacement",
+          "votes": []
+        },
+        {
+          "id": "opt-seed-3",
+          "text": "Footpath repair",
+          "votes": []
+        }
+      ]
+    }
+  ],
+  "meetings": [
+    {
+      "id": "meeting-seed-1",
+      "topic": "Waste pickup timing for INA Market",
+      "date": "2026-03-30",
+      "time": "11:00",
+      "mode": "In Person",
+      "details": "Discuss revised pickup hours for heavy market traffic days.",
+      "status": "pending",
+      "note": "",
+      "createdAt": "2026-03-26T22:28:02.374Z",
+      "updatedAt": "2026-03-26T22:28:02.374Z",
+      "createdBy": {
+        "id": "seed-citizen-1",
+        "name": "Aarav Mehta"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-seed-1",
+      "title": "Lajpat Nagar Drainage Upgrade",
+      "ward": "Kalkaji",
+      "budget": 3200000,
+      "targetDate": "2026-05-26",
+      "description": "Storm-water drain strengthening for monsoon overflow points around market lanes.",
+      "status": "active",
+      "progress": 38,
+      "completionPhotoDataUrl": "",
+      "completionVotes": {},
+      "createdAt": "2026-03-21T22:28:02.374Z",
+      "updatedAt": "2026-03-26T22:28:02.374Z",
+      "createdByName": "MLA Priya Sharma"
+    },
+    {
+      "id": "project-seed-2",
+      "title": "R K Puram LED Streetlight Expansion",
+      "ward": "R K Puram",
+      "budget": 1800000,
+      "targetDate": "2026-05-11",
+      "description": "Replacing dark stretches with LED fixtures and smart controllers.",
+      "status": "planned",
+      "progress": 0,
+      "completionPhotoDataUrl": "",
+      "completionVotes": {},
+      "createdAt": "2026-03-25T22:28:02.374Z",
+      "updatedAt": "2026-03-25T22:28:02.374Z",
+      "createdByName": "MLA Priya Sharma"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "announce-seed-1",
+      "message": "Night drain desilting drive is scheduled in Kalkaji on Friday.",
+      "priority": "important",
+      "createdAt": "2026-03-26T22:28:02.375Z",
+      "createdById": "seed-politician-1",
+      "createdByName": "MLA Priya Sharma"
+    },
+    {
+      "id": "announce-seed-2",
+      "message": "Citizen facilitation counters at Delhi Gate will stay open until 8 PM this week.",
+      "priority": "normal",
+      "createdAt": "2026-03-23T22:28:02.375Z",
+      "createdById": "seed-politician-1",
+      "createdByName": "MLA Priya Sharma"
+    }
+  ],
+  "promises": [
+    {
+      "id": "promise-seed-1",
+      "title": "Complaint response within 48 hours across central constituencies",
+      "targetDate": "2026-05-11",
+      "details": "Routine civic complaints should receive a first action update within two working days.",
+      "progress": 62,
+      "createdAt": "2026-03-17T22:28:02.375Z",
+      "createdById": "seed-politician-1",
+      "createdByName": "MLA Priya Sharma"
+    },
+    {
+      "id": "promise-seed-2",
+      "title": "LED conversion on internal roads in R K Puram and Malviya Nagar",
+      "targetDate": "2026-06-25",
+      "details": "Replace aging fixtures with LED lighting across internal neighbourhood roads.",
+      "progress": 28,
+      "createdAt": "2026-03-15T22:28:02.375Z",
+      "createdById": "seed-politician-1",
+      "createdByName": "MLA Priya Sharma"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "note-mn94sz3l-enbppu",
+      "userId": "usr-mn94a4d1-qtu071",
+      "message": "Your vote for \"Which service should receive additional budget this quarter?\" was recorded.",
+      "read": false,
+      "createdAt": "2026-03-27T16:44:29.745Z"
+    },
+    {
+      "id": "note-mn94a4d1-hmec9m",
+      "userId": "usr-mn94a4d1-qtu071",
+      "message": "Welcome to NagarikSetu. Your account is ready.",
+      "read": false,
+      "createdAt": "2026-03-27T16:29:50.101Z"
+    }
+  ],
+  "counters": {
+    "ticket": 2402
+  }
+}

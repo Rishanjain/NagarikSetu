@@ -1,56 +1,48 @@
-# NagarikSetu UI/UX + Role-Based Upgrade
+# NagarikSetu Civic Portal
 
-This implementation adds a complete role-based civic interface with improved UX and live-data-aware assistant behavior.
+This project runs as a React-based civic portal with separate citizen and politician workspaces plus a Python chatbot backend.
 
-## Included improvements
+## Current features
 
-- Separate auth and dashboards for `citizen` and `politician`.
-- Citizen features:
-  - Report issue (category, priority, location, description)
-  - Track personal issue status and updates
-  - Browse announcements and public promises
-  - Ask AI assistant with live civic + weather context
-- Politician features:
-  - Issue command center with status updates and public notes
-  - Publish announcements
-  - Create and update promises with progress tracker
-  - AI governance assistant for prioritization and public messaging
-- UX upgrades:
-  - Responsive layout
-  - Card-based information architecture
-  - Search/filter controls
-  - Live clock, issue ticker, and weather strip
-  - Google Maps area intelligence panel to find ongoing construction/repair work by location
-  - Toast feedback and animated UI atmosphere
-- Persistence:
-  - LocalStorage-based data store and session handling
-  - Cross-tab syncing via `storage` event
-
-## Files
-
-- `index.html`
-- `styles.css`
-- `app.js`
+- Citizen login, registration, complaint filing, petition support, poll voting, meeting requests, project tracking, notifications, and CSV export
+- Politician issue review, petition decisions, poll creation, meeting management, project tracking, announcements, and promise management
+- Floating chatbot launcher backed by Python through `/api/chat`
 
 ## Run locally
 
-Open `index.html` in a browser.
+1. Start the Python server:
 
-Demo accounts:
+   ```bash
+   python server.py
+   ```
 
-- `citizen@example.com / citizen123`
-- `politician@example.com / leader123`
+   If `python` is not mapped on your machine, use:
 
-## Google Maps setup (for area work map)
+   ```bash
+   py -3 server.py
+   ```
 
-1. Create a Google Maps API key in Google Cloud.
-2. Enable billing for the project.
-3. Enable these APIs:
-   - Maps JavaScript API
-   - Geocoding API
-4. In the app, open the "Construction & Repair Work Map" panel, paste the key, and click `Save Key`.
+2. Open:
 
-## Note
+   ```text
+   http://127.0.0.1:8000
+   ```
 
-This is a frontend implementation with localStorage persistence for rapid deployment/testing.  
-For production, connect auth and civic data operations to a secure backend and move password handling to server-side authentication.
+## Endpoints
+
+- `GET /api/health`
+- `POST /api/chat`
+
+Example payload:
+
+```json
+{
+  "message": "Track ticket NS-2401"
+}
+```
+
+## Notes
+
+- Portal data and chat history are stored in browser local storage.
+- Chatbot ticket creation is in-memory for the current Python session.
+- React is loaded from CDN modules in the browser, so internet access is needed for the React runtime and fonts.
